@@ -1,5 +1,7 @@
 # Market-Basket-Analysis-in-Sparse-E-commerce-Data
 Data Mining Project
+Market Basket Analysis in Sparse E-Commerce Data Evaluating Association Rules and Null-Invariance.pdf as a final report
+Also AI disclosure form is in here
 # Question
 How does extreme data sparsity in e-commerce transaction matrices affect the reliability of standard interestingness measures and to what extent can null-invariant metrics resolve the generation of misleading association rules?
 # How to Run
